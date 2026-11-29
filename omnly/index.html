@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Omnly — Your Mac's toolbox, around the notch." data-es="Omnly — La caja de herramientas de tu Mac, junto al notch.">Omnly — Your Mac's toolbox, around the notch.</title>
+<meta name="description" content="Omnly is a native macOS toolbox: keep your Mac awake, clean caches safely, uninstall apps, download media and keep your clipboard, AI agents and music in the notch." data-en="Omnly is a native macOS toolbox: keep your Mac awake, clean caches safely, uninstall apps, download media and keep your clipboard, AI agents and music in the notch." data-es="Omnly es una caja de herramientas nativa para macOS: mantén el Mac despierto, limpia cachés con seguridad, desinstala apps, descarga vídeos y ten tu portapapeles, tus agentes de IA y tu música en el notch.">
+<meta name="theme-color" content="#f5f4f0">
+<link rel="canonical" href="https://samuelclr91-del.github.io/clr91dev/omnly/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://samuelclr91-del.github.io/clr91dev/omnly/">
+<meta property="og:title" content="Omnly — Your Mac's toolbox, around the notch.">
+<meta property="og:description" content="A native macOS app by clr91dev.">
+<meta property="og:image" content="https://samuelclr91-del.github.io/clr91dev/assets/omnly-app-icon.png">
+<link rel="icon" href="../assets/omnly-app-icon.png">
+<link rel="stylesheet" href="../assets/studio.css">
+<script src="../assets/studio.js" defer>
+</script>
+<style>
+/* Illustration of Omnly's notch: drawn in HTML, not a screenshot. */
+.omnly-scene{position:relative;overflow:hidden;border-radius:28px;aspect-ratio:16/9;background:radial-gradient(120% 90% at 20% 10%,#f3a86b 0%,transparent 55%),radial-gradient(120% 90% at 85% 90%,#7a54d6 0%,transparent 60%),linear-gradient(160deg,#d86a7d,#3b2c6e);isolation:isolate}
+.omnly-scene .menubar{position:absolute;inset:0 0 auto;height:4.2%;min-height:18px;background:rgba(255,255,255,.18);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 2.2%;font:600 clamp(8px,1vw,13px)/1 "DM Sans",system-ui,sans-serif;color:#fff}
+.omnly-scene .menubar span:last-child{opacity:.9}
+.omnly-notch{position:absolute;top:0;left:50%;transform:translateX(-50%);width:58%;max-width:720px;background:rgba(246,245,242,.86);backdrop-filter:blur(30px) saturate(1.4);border-radius:0 0 clamp(18px,2.6vw,34px) clamp(18px,2.6vw,34px);box-shadow:0 18px 50px rgba(20,10,40,.35);padding:clamp(26px,3.4vw,44px) clamp(14px,2vw,26px) clamp(14px,2vw,24px);color:#1d1c1a;font-family:"DM Sans",system-ui,sans-serif}
+.omnly-notch::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:27%;height:clamp(14px,2vw,26px);background:#000;border-radius:0 0 12px 12px}
+.omnly-tabs{display:flex;gap:4px;font-size:clamp(8px,.95vw,12.5px);font-weight:600;color:#8a8984;margin-bottom:clamp(10px,1.6vw,20px)}
+.omnly-tabs span{padding:.4em .9em;border-radius:99px}
+.omnly-tabs .on{background:rgba(0,0,0,.08);color:#1d1c1a}
+.omnly-player{display:grid;grid-template-columns:38% 1fr;gap:clamp(12px,2.4vw,30px);align-items:center}
+.omnly-cover{aspect-ratio:1;border-radius:clamp(10px,1.6vw,20px);background:radial-gradient(circle at 30% 25%,#ffd28a,transparent 45%),linear-gradient(135deg,#f0657a,#6d3fd0);box-shadow:0 14px 34px rgba(109,63,208,.45)}
+.omnly-meta small{display:block;font-size:clamp(7px,.85vw,11px);font-weight:700;color:#8a8984;margin-bottom:.6em}
+.omnly-meta strong{display:block;font-size:clamp(14px,2.2vw,28px);line-height:1.1;letter-spacing:-.02em}
+.omnly-meta em{display:block;font-style:normal;color:#6f6e69;font-size:clamp(10px,1.3vw,17px);margin-top:.25em}
+.omnly-bar{height:clamp(3px,.45vw,6px);border-radius:9px;background:rgba(0,0,0,.12);margin:clamp(12px,2.4vw,30px) 0 .5em;overflow:hidden}
+.omnly-bar i{display:block;height:100%;width:34%;background:#1d1c1a;border-radius:9px;animation:omnly-progress 18s linear infinite}
+.omnly-times{display:flex;justify-content:space-between;font-size:clamp(7px,.8vw,10.5px);color:#8a8984;font-variant-numeric:tabular-nums}
+.omnly-controls{display:flex;justify-content:center;gap:16%;font-size:clamp(12px,2vw,26px);margin-top:clamp(6px,1.4vw,18px)}
+.omnly-pill{position:absolute;left:50%;transform:translateX(-50%);bottom:7%;display:flex;align-items:center;gap:clamp(40px,10vw,140px);background:#000;border-radius:99px;padding:clamp(5px,.7vw,9px) clamp(8px,1.1vw,14px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.omnly-pill .mini{width:clamp(14px,1.9vw,24px);aspect-ratio:1;border-radius:5px;background:linear-gradient(135deg,#f0657a,#6d3fd0)}
+.omnly-eq{display:flex;gap:2px;align-items:center;height:clamp(10px,1.4vw,18px)}
+.omnly-eq b{width:clamp(2px,.3vw,4px);background:#e48ad8;border-radius:3px;animation:omnly-eq 1s ease-in-out infinite alternate}
+.omnly-eq b:nth-child(2){animation-duration:.7s}.omnly-eq b:nth-child(3){animation-duration:1.2s}.omnly-eq b:nth-child(4){animation-duration:.85s}
+.omnly-pill-label{position:absolute;bottom:2.4%;left:50%;transform:translateX(-50%);color:#fff;font:600 clamp(7px,.85vw,11px)/1 "DM Sans",system-ui,sans-serif;opacity:.85;white-space:nowrap}
+@keyframes omnly-eq{from{height:25%}to{height:100%}}
+@keyframes omnly-progress{from{width:12%}to{width:96%}}
+@media (prefers-reduced-motion:reduce){.omnly-eq b,.omnly-bar i{animation:none}.omnly-eq b{height:60%}}
+.omnly-tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin:0 auto;max-width:1180px;padding:0 24px 90px}
+.omnly-tools article{background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06);border-radius:22px;padding:26px}
+.omnly-tools h3{font-size:21px;margin:10px 0 8px;letter-spacing:-.02em}
+.omnly-tools p{line-height:1.6;color:#5d5d57;margin:0}
+.omnly-tools .icon{font-size:24px}
+.omnly-note{max-width:800px;margin:0 auto 80px;padding:0 24px;color:#72736c;line-height:1.7;font-size:15px}
+</style>
+</head>
+<body class="product-page product-omnly">
+<a class="skip-link" data-en="Skip to content" data-es="Saltar al contenido" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="wordmark" href="../" aria-label="clr91dev — home"><img class="brand-icon" src="../assets/brand/clr91dev-icon-192.png" alt="" width="36" height="36"><span class="brand-name">clr91<span>dev</span></span>
+</a>
+<div class="header-links">
+<a class="desktop-only" href="../#apps">
+<span data-en="Apps" data-es="Apps" >Apps</span>
+</a>
+<a class="desktop-only" href="../#about">
+<span data-en="About" data-es="Sobre mí" >About</span>
+</a>
+<div class="language" aria-label="Language / Idioma">
+<button type="button" data-lang="en" aria-pressed="true">EN</button>
+<button type="button" data-lang="es" aria-pressed="false">ES</button>
+</div>
+<button class="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">
+<span data-en="Menu" data-es="Menú" >Menu</span>
+<i aria-hidden="true">
+</i>
+</button>
+</div>
+</header>
+<div class="menu-panel" id="site-menu" hidden>
+<nav aria-label="Menu">
+<a href="../trackle/">Trackle ↗</a>
+<a href="../bezly/">Bezly ↗</a>
+<a href="../zuvly/">Zuvly ↗</a>
+<a href="../omnly/">Omnly ↗</a>
+<a href="../#about">
+<span data-en="A little about me" data-es="Un poco sobre mí" >A little about me</span>
+</a>
+<a href="../#contact">
+<span data-en="Let’s talk" data-es="Hablemos" >Let’s talk</span>
+</a>
+</nav>
+<div class="menu-bottom">
+<a href="mailto:clr91dev@gmail.com">clr91dev@gmail.com ↗</a>
+<span data-en="Independent apps. Made in Madrid." data-es="Apps independientes. Hechas en Madrid." >Independent apps. Made in Madrid.</span>
+</div>
+</div>
+<main id="main">
+<section class="product-intro">
+<div>
+<div class="product-name">
+<img src="../assets/omnly-app-icon.png" alt="" width="512" height="512">
+<span>Omnly</span>
+</div>
+<h1 data-en="Your Mac's toolbox. Right by the notch." data-es="La caja de herramientas de tu Mac. Junto al notch." >Your Mac's toolbox. Right by the notch.</h1>
+</div>
+<div class="intro-right">
+<p data-en="Keep your Mac awake, clean up safely, uninstall apps completely and keep your clipboard, your AI agents and the song you are listening to one hover away." data-es="Mantén el Mac despierto, limpia con seguridad, desinstala apps por completo y ten tu portapapeles, tus agentes de IA y la canción que escuchas a un gesto del ratón." >Keep your Mac awake, clean up safely, uninstall apps completely and keep your clipboard, your AI agents and the song you are listening to one hover away.</p>
+<div class="product-actions">
+<a class="store-link" href="https://github.com/samuelclr91-del/clr91dev/releases/latest/download/Omnly.dmg">
+<span data-en="Download for Mac ↓" data-es="Descargar para Mac ↓" >Download for Mac ↓</span>
+</a>
+</div>
+<p class="product-platform" data-en="macOS 26 or later · Signed by clr91dev" data-es="macOS 26 o posterior · Firmada por clr91dev" >macOS 26 or later · Signed by clr91dev</p>
+</div>
+</section>
+<div class="product-cover">
+<div class="omnly-scene" role="img" aria-label="Illustration of Omnly's notch shelf playing a song" data-alt-en="Illustration of Omnly's notch shelf playing a song" data-alt-es="Ilustración del panel del notch de Omnly reproduciendo una canción">
+<div class="menubar"><span>Omnly</span><span>dom 29 nov 18:30</span></div>
+<div class="omnly-notch" aria-hidden="true">
+<div class="omnly-tabs"><span data-en="Collections" data-es="Colecciones">Collections</span><span data-en="Clipboard" data-es="Portapapeles">Clipboard</span><span data-en="Agents" data-es="Agentes">Agents</span><span class="on" data-en="Music" data-es="Música">Music</span></div>
+<div class="omnly-player">
+<div class="omnly-cover"></div>
+<div class="omnly-meta">
+<small>♪ Apple Music · Spotify</small>
+<strong data-en="Your song, in the notch" data-es="Tu canción, en el notch">Your song, in the notch</strong>
+<em data-en="Artwork, progress and controls" data-es="Carátula, progreso y controles">Artwork, progress and controls</em>
+<div class="omnly-bar"><i></i></div>
+<div class="omnly-times"><span>1:39</span><span>-4:03</span></div>
+<div class="omnly-controls"><span>⏮</span><span>⏸</span><span>⏭</span></div>
+</div>
+</div>
+</div>
+<div class="omnly-pill" aria-hidden="true"><span class="mini"></span><span class="omnly-eq"><b></b><b></b><b></b><b></b></span></div>
+<span class="omnly-pill-label" aria-hidden="true" data-en="While it plays, the notch shows the artwork and an equalizer" data-es="Mientras suena, el notch muestra la carátula y un ecualizador">While it plays, the notch shows the artwork and an equalizer</span>
+</div>
+<div class="product-cover-caption">
+<span>Omnly / clr91dev</span>
+<span data-en="Illustration of the notch shelf." data-es="Ilustración del panel del notch." >Illustration of the notch shelf.</span>
+</div>
+</div>
+<section class="product-story">
+<p class="eyebrow" data-en="The app" data-es="La app" >The app</p>
+<div class="story-copy">
+<h2 data-en="One app instead of ten little utilities." data-es="Una app en lugar de diez utilidades sueltas." >One app instead of ten little utilities.</h2>
+<p data-en="Omnly lives in the menu bar and around the notch. Hover the notch to open a shelf with your collections, clipboard history, AI agents and the music you are playing. Everything else is one click away in the main window." data-es="Omnly vive en la barra de menús y alrededor del notch. Pasa el ratón por el notch y se abre un panel con tus colecciones, el historial del portapapeles, tus agentes de IA y la música que suena. Todo lo demás está a un clic en la ventana principal." >Omnly lives in the menu bar and around the notch. Hover the notch to open a shelf with your collections, clipboard history, AI agents and the music you are playing. Everything else is one click away in the main window.</p>
+</div>
+</section>
+<section class="omnly-tools" aria-label="Tools">
+<article><span class="icon" aria-hidden="true">♪</span><h3 data-en="Music in the notch" data-es="Música en el notch">Music in the notch</h3><p data-en="The song playing in Apple Music or Spotify, with its artwork and a tinted equalizer. Hover to see the album, jump in the song and skip tracks." data-es="La canción que suena en Apple Music o Spotify, con su carátula y un ecualizador de su color. Pasa el ratón para ver el álbum, avanzar en la canción y cambiar de tema.">The song playing in Apple Music or Spotify, with its artwork and a tinted equalizer. Hover to see the album, jump in the song and skip tracks.</p></article>
+<article><span class="icon" aria-hidden="true">✳</span><h3 data-en="AI agents" data-es="Agentes de IA">AI agents</h3><p data-en="See when Claude Code or Codex is working and when it is your turn, plus today's tokens and your plan limits." data-es="Mira cuándo Claude Code o Codex están trabajando y cuándo te toca, además de los tokens de hoy y los límites de tu plan.">See when Claude Code or Codex is working and when it is your turn, plus today's tokens and your plan limits.</p></article>
+<article><span class="icon" aria-hidden="true">⌥</span><h3 data-en="Clipboard and screenshots" data-es="Portapapeles y capturas">Clipboard and screenshots</h3><p data-en="Your clipboard history with ⌥⌘V, and every new screenshot ready to drop into a collection." data-es="El historial del portapapeles con ⌥⌘V, y cada captura nueva lista para guardar en una colección.">Your clipboard history with ⌥⌘V, and every new screenshot ready to drop into a collection.</p></article>
+<article><span class="icon" aria-hidden="true">☕︎</span><h3 data-en="Keep awake" data-es="Mantener activo">Keep awake</h3><p data-en="Timed or indefinite sessions, with the display on or off, a battery limit and closed-lid mode." data-es="Sesiones con tiempo o indefinidas, con la pantalla encendida o apagada, límite de batería y modo tapa cerrada.">Timed or indefinite sessions, with the display on or off, a battery limit and closed-lid mode.</p></article>
+<article><span class="icon" aria-hidden="true">✦</span><h3 data-en="Cleaner and uninstaller" data-es="Limpieza y desinstalador">Cleaner and uninstaller</h3><p data-en="Clear caches only when it is provably safe, find large files and remove apps with their leftovers. Everything goes to the Trash and can be undone." data-es="Borra cachés solo cuando es seguro, encuentra archivos grandes y elimina apps con sus restos. Todo va a la Papelera y se puede deshacer.">Clear caches only when it is provably safe, find large files and remove apps with their leftovers. Everything goes to the Trash and can be undone.</p></article>
+<article><span class="icon" aria-hidden="true">↓</span><h3 data-en="Downloader" data-es="Descargas">Downloader</h3><p data-en="Save videos and images from the links you paste, for content you are allowed to keep." data-es="Guarda vídeos e imágenes de los enlaces que pegues, siempre que tengas derecho a conservarlos.">Save videos and images from the links you paste, for content you are allowed to keep.</p></article>
+</section>
+<p class="omnly-note" data-en="Omnly is distributed outside the Mac App Store because it needs system access that sandboxed apps cannot have, like closed-lid mode or removing other apps' leftovers. Each version is signed with clr91dev's Developer ID and notarized by Apple. On first use, macOS asks before Omnly can control Music, Spotify or the Finder." data-es="Omnly se distribuye fuera de la Mac App Store porque necesita accesos al sistema que las apps con sandbox no pueden tener, como el modo tapa cerrada o eliminar los restos de otras apps. Cada versión está firmada con el Developer ID de clr91dev y notarizada por Apple. La primera vez, macOS te pregunta antes de que Omnly pueda controlar Música, Spotify o el Finder.">Omnly is distributed outside the Mac App Store because it needs system access that sandboxed apps cannot have, like closed-lid mode or removing other apps' leftovers. Each version is signed with clr91dev's Developer ID and notarized by Apple. On first use, macOS asks before Omnly can control Music, Spotify or the Finder.</p>
+<section class="product-cta">
+<h2 data-en="Try it on your Mac." data-es="Pruébala en tu Mac." >Try it on your Mac.</h2>
+<a class="store-link" href="https://github.com/samuelclr91-del/clr91dev/releases/latest/download/Omnly.dmg">
+<span data-en="Download Omnly ↓" data-es="Descargar Omnly ↓" >Download Omnly ↓</span>
+</a>
+</section>
+</main>
+<a class="next-project" href="../trackle/">
+<span data-en="Discover the next app" data-es="Descubre la siguiente app" >Discover the next app</span>
+<strong>Trackle ↗</strong>
+</a>
+<footer class="site-footer">
+<span>© 2026 clr91dev · Omnly</span>
+<div class="footer-legal">
+<a href="./privacy/"><span data-en="Privacy" data-es="Privacidad">Privacy</span></a>
+<a href="./terms/"><span data-en="Terms" data-es="Términos">Terms</span></a>
+<a href="mailto:clr91dev@gmail.com">
+<span data-en="Contact" data-es="Contacto" >Contact</span>
+</a>
+<a href="../">
+<span data-en="Back to home ↑" data-es="Volver al inicio ↑" >Back to home ↑</span>
+</a>
+</div>
+</footer>
+</body>
+</html>
