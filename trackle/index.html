@@ -2,244 +2,204 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="Trackle — Your finances. In perspective." data-es="Trackle — Tus finanzas. En perspectiva." >Trackle — Your finances. In perspective.</title>
-<meta name="description" content="Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances." data-en="Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances." data-es="Gastos, ingresos, presupuestos y suscripciones. Una visión más clara de tus finanzas del día a día.">
-<meta name="theme-color" content="#f5f4f0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trackle — Your finances. In perspective.</title>
+<meta name="description" content="Spending, income, budgets and subscriptions in one clear view of your month. Trackle never asks for your bank logins." data-en="Spending, income, budgets and subscriptions in one clear view of your month. Trackle never asks for your bank logins." data-es="Gastos, ingresos, presupuestos y suscripciones en una vista clara de tu mes. Trackle nunca te pide las claves del banco.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://samuelclr91-del.github.io/clr91dev/trackle/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Trackle — Your finances. In perspective.">
-<meta property="og:description" content="Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances.">
 <meta property="og:url" content="https://samuelclr91-del.github.io/clr91dev/trackle/">
-<meta property="og:image" content="https://samuelclr91-del.github.io/clr91dev/assets/bezly-exports/trackle-home-bezly.webp">
-<link rel="icon" href="../assets/trackle-app-icon.png">
-<link rel="apple-touch-icon" href="../assets/trackle-app-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="../assets/studio.css">
-<script src="../assets/studio.js" defer>
-</script>
+<meta property="og:title" content="Trackle — Your finances. In perspective.">
+<meta property="og:description" content="Spending, income, budgets and subscriptions in one clear view.">
+<meta property="og:image" content="https://samuelclr91-del.github.io/clr91dev/assets/media/icons/trackle.png">
+<link rel="icon" href="../assets/media/icons/trackle.png">
+<link rel="apple-touch-icon" href="../assets/media/icons/trackle.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/site.js" defer></script>
 </head>
-<body class="product-page product-trackle">
-<a class="skip-link" data-en="Skip to content" data-es="Saltar al contenido" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="wordmark" href="../" aria-label="clr91dev — home"><img class="brand-icon" src="../assets/brand/clr91dev-icon-192.png" alt="" width="36" height="36"><span class="brand-name">clr91<span>dev</span></span>
-</a>
-<div class="header-links">
-<a class="desktop-only" href="../#apps">
-<span data-en="Apps" data-es="Apps" >Apps</span>
-</a>
-<a class="desktop-only" href="../#about">
-<span data-en="About" data-es="Sobre mí" >About</span>
-</a>
-<div class="language" aria-label="Language / Idioma">
-<button type="button" data-lang="en" aria-pressed="true">EN</button>
-<button type="button" data-lang="es" aria-pressed="false">ES</button>
-</div>
-<button class="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">
-<span data-en="Menu" data-es="Menú" >Menu</span>
-<i aria-hidden="true">
-</i>
-</button>
-</div>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="wordmark" href="../" aria-label="clr91dev, home" data-label-en="clr91dev, home" data-label-es="clr91dev, inicio">clr91dev</a>
+    <nav class="nav-links" aria-label="Apps">
+      <a href="../omnly/">Omnly</a>
+      <a href="../trackle/" aria-current="page">Trackle</a>
+      <a href="../bezly/">Bezly</a>
+      <a href="../zuvly/">Zuvly</a>
+    </nav>
+    <div class="nav-end">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-dark btn-sm nav-cta" href="https://apps.apple.com/app/id6745257638" data-en="App Store" data-es="App Store">App Store</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-en="Menu" data-es="Menú">Menu</button>
+    </div>
+  </div>
+  <div class="nav-menu" id="nav-menu" hidden>
+    <nav class="wrap" aria-label="Menu" data-label-en="Menu" data-label-es="Menú">
+      <a href="../" data-en="Home" data-es="Inicio">Home</a>
+      <a href="../omnly/">Omnly</a>
+      <a href="../trackle/" aria-current="page">Trackle</a>
+      <a href="../bezly/">Bezly</a>
+      <a href="../zuvly/">Zuvly</a>
+      <a href="https://apps.apple.com/app/id6745257638" data-en="Get Trackle" data-es="Descargar Trackle">Get Trackle</a>
+    </nav>
+  </div>
 </header>
-<div class="menu-panel" id="site-menu" hidden>
-<nav aria-label="Menu">
-<a href="../trackle/">Trackle ↗</a>
-<a href="../bezly/">Bezly ↗</a>
-<a href="../zuvly/">Zuvly ↗</a>
-<a href="../omnly/">Omnly ↗</a>
-<a href="../#about">
-<span data-en="A little about me" data-es="Un poco sobre mí" >A little about me</span>
-</a>
-<a href="../#contact">
-<span data-en="Let’s talk" data-es="Hablemos" >Let’s talk</span>
-</a>
-</nav>
-<div class="menu-bottom">
-<a href="mailto:clr91dev@gmail.com">clr91dev@gmail.com ↗</a>
-<span data-en="Independent apps. Made in Madrid." data-es="Apps independientes. Hechas en Madrid." >Independent apps. Made in Madrid.</span>
-</div>
-</div>
+
 <main id="main">
-<section class="product-intro">
-<div>
-<a class="product-name" href="https://apps.apple.com/app/id6745257638" target="_blank" rel="noopener noreferrer">
-<img src="../assets/trackle-app-icon.png" alt="" data-alt-en="" data-alt-es="" class="" fetchpriority=high decoding="async" width="512" height="512">
-<span>Trackle ↗</span>
-</a>
-<h1 data-en="Your finances. In perspective." data-es="Tus finanzas. En perspectiva." >Your finances. In perspective.</h1>
-</div>
-<div class="intro-right">
-<p data-en="Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances." data-es="Gastos, ingresos, presupuestos y suscripciones. Una visión más clara de tus finanzas del día a día." >Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances.</p>
-<div class="product-actions">
-<a class="store-link" href="https://apps.apple.com/app/id6745257638" target="_blank" rel="noopener noreferrer">
-<span data-en="Download on the App Store" data-es="Descargar en App Store" >Download on the App Store</span>
-<span aria-hidden="true">↗</span>
-</a>
-<a class="underlined-link" href="#features">
-<span data-en="Take a look ↓" data-es="Echa un vistazo ↓" >Take a look ↓</span>
-</a>
-</div>
-<p class="product-platform" data-en="Made for iPhone, iPhone Duo, iPad &amp; Mac" data-es="Hecha para iPhone, iPhone Duo, iPad y Mac" >Made for iPhone, iPhone Duo, iPad &amp; Mac</p>
-</div>
-</section>
-<div class="product-cover" data-preview data-preview-name="Trackle">
-<div class="device-switch" role="group" aria-label="Device preview" data-label-en="Device preview" data-label-es="Vista de dispositivo">
-<span data-en="Preview" data-es="Vista">Preview</span>
-<div>
-<button type="button" data-preview-device="phone" aria-pressed="true">iPhone</button>
-<button type="button" data-preview-device="duo" aria-pressed="false">iPhone Duo</button>
-<button type="button" data-preview-device="mac" aria-pressed="false">Mac</button>
-</div>
-</div>
-<div class="project-art trackle-scene native-scene" >
-<img class="scene-render" src="../assets/bezly-exports/trackle-home-bezly.webp" alt="Trackle — device mockup created with Bezly" data-alt-en="Trackle — device mockup created with Bezly" data-alt-es="Trackle — mockup creado con Bezly" width="2400" height="1350" loading="lazy" decoding="async" data-src-phone="../assets/bezly-exports/trackle-home-bezly.webp" data-src-duo="../assets/bezly-exports/trackle-duo-bezly.webp" data-src-mac="../assets/bezly-exports/trackle-mac-bezly.webp">
-<span class="project-backword">Trackle</span>
-<span class="scene-note" data-en="Your money, in perspective." data-es="Tu dinero, en perspectiva." >Your money, in perspective.</span>
-<span class="scene-tag">iPhone</span>
-</div>
-<div class="product-cover-caption">
-<span>Trackle / clr91dev</span>
-<span data-en="Current app screens. Created with Bezly." data-es="Pantallas actuales de la app. Creadas con Bezly." >Current app screens. Created with Bezly.</span>
-</div>
-</div>
-<section class="product-story">
-<p class="eyebrow" data-en="The idea" data-es="La idea" >The idea</p>
-<div class="story-copy">
-<h2 data-en="A little clarity goes a long way." data-es="Un poco de claridad cambia mucho." >A little clarity goes a long way.</h2>
-<p data-en="Everyday expenses and recurring payments tell the same story. Trackle brings them together with your income and budget, so you can see the whole month." data-es="Los gastos del día a día y los pagos recurrentes forman parte de la misma historia. Trackle los reúne con tus ingresos y presupuesto para que veas el mes completo." >Everyday expenses and recurring payments tell the same story. Trackle brings them together with your income and budget, so you can see the whole month.</p>
-</div>
-</section>
-<section id="features" aria-label="App features" data-label-en="App features" data-label-es="Funciones de la app">
-<article class="feature-row">
-<div class="feature-copy">
-<p class="eyebrow" data-en="01 / Overview" data-es="01 / Vista general" >01 / Overview</p>
-<h3 data-en="Your month, in perspective." data-es="Tu mes, en perspectiva." >Your month, in perspective.</h3>
-<p data-en="Expenses, income, balance and monthly budget in one view. Understand where your money goes, with a breakdown by category." data-es="Gastos, ingresos, balance y presupuesto mensual en una sola vista. Entiende adónde va tu dinero con el desglose por categorías." >Expenses, income, balance and monthly budget in one view. Understand where your money goes, with a breakdown by category.</p>
-<div class="feature-bits">
-<span data-en="Monthly budget" data-es="Presupuesto mensual" >Monthly budget</span>
-<span data-en="Income &amp; expenses" data-es="Ingresos y gastos" >Income &amp; expenses</span>
-</div>
-</div>
-<figure class="feature-media native-media">
-<img src="../assets/bezly-exports/trackle-home-bezly.webp" alt="Your month, in perspective." data-alt-en="Your month, in perspective." data-alt-es="Tu mes, en perspectiva." class="native-feature-image" width="2400" height="1350" loading="lazy" decoding="async">
-</figure>
-</article>
-<article class="feature-row">
-<div class="feature-copy">
-<p class="eyebrow" data-en="02 / Calendar" data-es="02 / Calendario" >02 / Calendar</p>
-<h3 data-en="Every transaction has its day." data-es="Cada movimiento tiene su día." >Every transaction has its day.</h3>
-<p data-en="Explore your finances on the calendar. See your movements and upcoming renewals in context." data-es="Explora tus finanzas en el calendario. Consulta tus movimientos y próximas renovaciones con perspectiva." >Explore your finances on the calendar. See your movements and upcoming renewals in context.</p>
-<div class="feature-bits">
-<span data-en="Monthly view" data-es="Vista mensual" >Monthly view</span>
-<span data-en="Renewals" data-es="Renovaciones" >Renewals</span>
-</div>
-</div>
-<figure class="feature-media native-media">
-<img src="../assets/bezly-exports/trackle-calendar-bezly.webp" alt="Every transaction has its day." data-alt-en="Every transaction has its day." data-alt-es="Cada movimiento tiene su día." class="native-feature-image" width="2400" height="1350" loading="lazy" decoding="async">
-</figure>
-</article>
-<article class="feature-row">
-<div class="feature-copy">
-<p class="eyebrow" data-en="03 / Statistics" data-es="03 / Estadísticas" >03 / Statistics</p>
-<h3 data-en="Your spending, made visible." data-es="Tu gasto, a la vista." >Your spending, made visible.</h3>
-<p data-en="Compare periods and explore the categories behind your expenses. A visual way to understand your habits." data-es="Compara periodos y explora las categorías de tus gastos. Una forma visual de entender tus hábitos." >Compare periods and explore the categories behind your expenses. A visual way to understand your habits.</p>
-<div class="feature-bits">
-<span data-en="Categories" data-es="Categorías" >Categories</span>
-<span data-en="Trends" data-es="Tendencias" >Trends</span>
-</div>
-</div>
-<figure class="feature-media native-media">
-<img src="../assets/bezly-exports/trackle-statistics-bezly.webp" alt="Your spending, made visible." data-alt-en="Your spending, made visible." data-alt-es="Tu gasto, a la vista." class="native-feature-image" width="2400" height="1350" loading="lazy" decoding="async">
-</figure>
-</article>
-<article class="feature-row">
-<div class="feature-copy">
-<p class="eyebrow" data-en="04 / Assistant" data-es="04 / Asistente" >04 / Assistant</p>
-<h3 data-en="Ask a little. Understand more." data-es="Pregunta un poco. Entiende más." >Ask a little. Understand more.</h3>
-<p data-en="Ask about your expenses and explore an analysis of your finances from the app’s assistant." data-es="Pregunta por tus gastos y consulta un análisis de tus finanzas desde el asistente de la app." >Ask about your expenses and explore an analysis of your finances from the app’s assistant.</p>
-<div class="feature-bits">
-<span data-en="Questions &amp; answers" data-es="Preguntas y respuestas" >Questions &amp; answers</span>
-<span data-en="Financial overview" data-es="Visión de tus finanzas" >Financial overview</span>
-</div>
-</div>
-<figure class="feature-media native-media">
-<img src="../assets/bezly-exports/trackle-assistant-bezly.webp" alt="Ask a little. Understand more." data-alt-en="Ask a little. Understand more." data-alt-es="Pregunta un poco. Entiende más." class="native-feature-image" width="2400" height="1350" loading="lazy" decoding="async">
-</figure>
-</article>
-<article class="feature-row">
-<div class="feature-copy">
-<p class="eyebrow" data-en="05 / Subscriptions" data-es="05 / Suscripciones" >05 / Subscriptions</p>
-<h3 data-en="Keep recurring payments in view." data-es="No pierdas de vista lo recurrente." >Keep recurring payments in view.</h3>
-<p data-en="Bring subscriptions, amounts and renewal dates together. A clear view of what you pay, and when." data-es="Reúne suscripciones, importes y fechas de renovación. Una vista clara de lo que pagas y cuándo." >Bring subscriptions, amounts and renewal dates together. A clear view of what you pay, and when.</p>
-<div class="feature-bits">
-<span data-en="Recurring payments" data-es="Pagos recurrentes" >Recurring payments</span>
-<span data-en="Renewal dates" data-es="Fechas de renovación" >Renewal dates</span>
-</div>
-</div>
-<figure class="feature-media native-media">
-<img src="../assets/bezly-exports/trackle-subscriptions-bezly.webp" alt="Keep recurring payments in view." data-alt-en="Keep recurring payments in view." data-alt-es="No pierdas de vista lo recurrente." class="native-feature-image" width="2400" height="1350" loading="lazy" decoding="async">
-</figure>
-</article>
-</section>
-<section class="privacy-section" id="privacy">
-<p class="eyebrow" data-en="Privacy, by design" data-es="Privacidad, desde el diseño" >Privacy, by design</p>
-<div>
-<h2 data-en="Your payments are yours." data-es="Tus pagos son tuyos." >Your payments are yours.</h2>
-<p data-en="Trackle never asks for your bank credentials. You choose what to add, edit or remove. Your information stays within the Apple ecosystem, and iCloud can keep it available on your devices." data-es="Trackle nunca te pide las claves del banco. Tú decides qué añadir, editar o eliminar. Tu información permanece en el ecosistema de Apple e iCloud puede mantenerla disponible en tus dispositivos." >Trackle never asks for your bank credentials. You choose what to add, edit or remove. Your information stays within the Apple ecosystem, and iCloud can keep it available on your devices.</p>
-<a class="underlined-link" href="./privacy/">
-<span data-en="Read the privacy policy ↗" data-es="Leer la política de privacidad ↗" >Read the privacy policy ↗</span>
-</a>
-</div>
-</section>
-<section class="faq-section">
-<p class="eyebrow" data-en="Good to know" data-es="Conviene saber" >Good to know</p>
-<div>
-<details>
-<summary data-en="Does Trackle connect to my bank?" data-es="¿Trackle se conecta a mi banco?" >Does Trackle connect to my bank?</summary>
-<p data-en="No. You add the subscriptions and recurring expenses you want to track, so Trackle never needs your bank credentials." data-es="No. Tú añades las suscripciones y gastos recurrentes que quieres controlar, así que Trackle no necesita tus claves bancarias." >No. You add the subscriptions and recurring expenses you want to track, so Trackle never needs your bank credentials.</p>
-</details>
-<details>
-<summary data-en="Can I use it on iPhone, iPhone Duo, iPad and Mac?" data-es="¿Puedo usarla en iPhone, iPhone Duo, iPad y Mac?" >Can I use it on iPhone, iPhone Duo, iPad and Mac?</summary>
-<p data-en="Yes. Trackle includes layouts for iPhone, iPhone Duo, iPad and Mac, with room for more detail on larger screens." data-es="Sí. Trackle incluye diseños para iPhone, iPhone Duo, iPad y Mac, con espacio para más detalle en las pantallas grandes." >Yes. Trackle includes layouts for iPhone, iPhone Duo, iPad and Mac, with room for more detail on larger screens.</p>
-</details>
-<details>
-<summary data-en="Is it only for digital subscriptions?" data-es="¿Sirve solo para suscripciones digitales?" >Is it only for digital subscriptions?</summary>
-<p data-en="No. You can also organize recurring personal expenses such as rent, insurance, utilities or memberships." data-es="No. También puedes organizar gastos personales recurrentes como alquiler, seguros, suministros o cuotas." >No. You can also organize recurring personal expenses such as rent, insurance, utilities or memberships.</p>
-</details>
-<details>
-<summary data-en="Does Trackle cancel subscriptions for me?" data-es="¿Trackle cancela las suscripciones por mí?" >Does Trackle cancel subscriptions for me?</summary>
-<p data-en="No. Trackle helps you see what renews and when. A cancellation is still completed directly with the service provider." data-es="No. Trackle te ayuda a ver qué renueva y cuándo. La cancelación se completa directamente con el proveedor del servicio." >No. Trackle helps you see what renews and when. A cancellation is still completed directly with the service provider.</p>
-</details>
-</div>
-</section>
-<section class="product-cta">
-<h2 data-en="A clearer view starts here." data-es="Todo empieza por verlo claro." >A clearer view starts here.</h2>
-<a class="store-link" href="https://apps.apple.com/app/id6745257638" target="_blank" rel="noopener noreferrer">
-<span data-en="Get Trackle ↗" data-es="Descargar Trackle ↗" >Get Trackle ↗</span>
-</a>
-</section>
+  <section class="p-hero">
+    <div class="wrap">
+      <img class="p-icon reveal-scale" src="../assets/media/icons/trackle.png" alt="" width="120" height="120">
+      <h1 class="display reveal" style="--d:.06s"><span data-en="Your finances. In perspective" data-es="Tus finanzas. En perspectiva">Your finances. In perspective</span><span class="dot" style="color:#1fb58f">.</span></h1>
+      <p class="lead reveal" style="--d:.14s" data-en="Spending, income, budgets and subscriptions. A clearer view of your everyday finances." data-es="Gastos, ingresos, presupuestos y suscripciones. Una visión más clara de tus finanzas del día a día.">Spending, income, budgets and subscriptions. A clearer view of your everyday finances.</p>
+      <div class="actions reveal" style="--d:.22s">
+        <a class="btn btn-dark" href="https://apps.apple.com/app/id6745257638" data-en="Download on the App Store" data-es="Descargar en App Store">Download on the App Store</a>
+        <a class="link-arrow" href="#features"><span data-en="Take a look" data-es="Echa un vistazo">Take a look</span><span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="small reveal" style="--d:.28s" data-en="For iPhone, iPhone Duo, iPad and Mac" data-es="Para iPhone, iPhone Duo, iPad y Mac">For iPhone, iPhone Duo, iPad and Mac</p>
+    </div>
+  </section>
+
+  <section class="p-film">
+    <div class="wrap">
+      <div class="film-frame dark reveal-scale" style="--panel-bg:#05100d">
+        <video data-autoplay muted loop playsinline preload="none" width="1280" height="720" poster="../assets/media/trackle/film-poster.webp" data-src="../assets/media/trackle/film.mp4" aria-label="Trackle promo film: subscriptions, calendar and statistics" data-label-en="Trackle promo film: subscriptions, calendar and statistics" data-label-es="Vídeo promocional de Trackle: suscripciones, calendario y estadísticas"></video>
+        <button class="media-toggle" type="button" data-media-toggle aria-pressed="true" aria-label="Pause animation">
+          <svg class="i-pause" viewBox="0 0 14 14" fill="currentColor"><rect x="2.5" y="2" width="3" height="10" rx="1"/><rect x="8.5" y="2" width="3" height="10" rx="1"/></svg>
+          <svg class="i-play" viewBox="0 0 14 14" fill="currentColor"><path d="M3.5 2.2v9.6L12 7z"/></svg>
+        </button>
+      </div>
+      <p class="small film-caption" data-en="The Trackle film, in Spanish." data-es="La película de Trackle.">The Trackle film, in Spanish.</p>
+    </div>
+  </section>
+
+  <section class="section-tight statement">
+    <div class="wrap reveal">
+      <p class="eyebrow" data-en="The idea" data-es="La idea">The idea</p>
+      <h2 class="title" data-en="A little clarity goes a long way." data-es="Un poco de claridad cambia mucho.">A little clarity goes a long way.</h2>
+      <p class="lead" data-en="Everyday spending and recurring payments are part of the same story. Trackle brings them together with your income and budget, so you can see the whole month." data-es="Los gastos del día a día y los pagos recurrentes forman parte de la misma historia. Trackle los reúne con tus ingresos y tu presupuesto para que veas el mes completo.">Everyday spending and recurring payments are part of the same story. Trackle brings them together with your income and budget, so you can see the whole month.</p>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-label="Features" data-label-en="Features" data-label-es="Funciones">
+    <div class="wrap features">
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="01 · Overview" data-es="01 · Vista general">01 · Overview</p>
+          <h3 class="title-s" data-en="Your month, in perspective." data-es="Tu mes, en perspectiva.">Your month, in perspective.</h3>
+          <p class="text" data-en="Spending, income, balance and monthly budget in a single view. See where your money goes with the breakdown by category." data-es="Gastos, ingresos, balance y presupuesto mensual en una sola vista. Entiende adónde va tu dinero con el desglose por categorías.">Spending, income, balance and monthly budget in a single view. See where your money goes with the breakdown by category.</p>
+          <div class="tags"><span data-en="Monthly budget" data-es="Presupuesto mensual">Monthly budget</span><span data-en="Income and spending" data-es="Ingresos y gastos">Income and spending</span></div>
+        </div>
+        <div class="feature-media reveal-scale" style="--surface:#eef3f1" data-parallax>
+          <img class="phone" src="../assets/media/trackle/iphone-en-home.webp" data-src-en="../assets/media/trackle/iphone-en-home.webp" data-src-es="../assets/media/trackle/iphone-es-home.webp" width="720" height="1466" alt="Trackle’s Home screen on iPhone" data-alt-en="Trackle’s Home screen on iPhone" data-alt-es="La pantalla de inicio de Trackle en iPhone" loading="lazy">
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="02 · Calendar" data-es="02 · Calendario">02 · Calendar</p>
+          <h3 class="title-s" data-en="Every transaction has its day." data-es="Cada movimiento tiene su día.">Every transaction has its day.</h3>
+          <p class="text" data-en="Explore your finances on a calendar. See your transactions and upcoming renewals at a glance." data-es="Explora tus finanzas en el calendario. Consulta tus movimientos y las próximas renovaciones de un vistazo.">Explore your finances on a calendar. See your transactions and upcoming renewals at a glance.</p>
+          <div class="tags"><span data-en="Monthly view" data-es="Vista mensual">Monthly view</span><span data-en="Renewals" data-es="Renovaciones">Renewals</span></div>
+        </div>
+        <div class="feature-media reveal-scale" style="--surface:#eef3f1">
+          <img class="wide" src="../assets/media/trackle/ipad-en-calendar.webp" data-src-en="../assets/media/trackle/ipad-en-calendar.webp" data-src-es="../assets/media/trackle/ipad-es-calendar.webp" width="1200" height="920" alt="Trackle’s calendar on iPad" data-alt-en="Trackle’s calendar on iPad" data-alt-es="El calendario de Trackle en iPad" loading="lazy">
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="03 · Statistics" data-es="03 · Estadísticas">03 · Statistics</p>
+          <h3 class="title-s" data-en="Your spending, in plain sight." data-es="Tu gasto, a la vista.">Your spending, in plain sight.</h3>
+          <p class="text" data-en="Compare periods and explore your spending by category. A visual way to understand your habits." data-es="Compara periodos y explora las categorías de tus gastos. Una forma visual de entender tus hábitos.">Compare periods and explore your spending by category. A visual way to understand your habits.</p>
+          <div class="tags"><span data-en="Categories" data-es="Categorías">Categories</span><span data-en="Trends" data-es="Tendencias">Trends</span></div>
+        </div>
+        <div class="feature-media reveal-scale" style="--surface:#eef3f1" data-parallax>
+          <img class="phone" src="../assets/media/trackle/iphone-en-stats.webp" data-src-en="../assets/media/trackle/iphone-en-stats.webp" data-src-es="../assets/media/trackle/iphone-es-stats.webp" width="720" height="1466" alt="Trackle’s statistics on iPhone" data-alt-en="Trackle’s statistics on iPhone" data-alt-es="Las estadísticas de Trackle en iPhone" loading="lazy">
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="04 · Subscriptions" data-es="04 · Suscripciones">04 · Subscriptions</p>
+          <h3 class="title-s" data-en="Keep an eye on what recurs." data-es="No pierdas de vista lo recurrente.">Keep an eye on what recurs.</h3>
+          <p class="text" data-en="This month’s total, a breakdown by category and a page for every subscription with its price history. See what you pay and when." data-es="El total del mes, el desglose por categorías y una página para cada suscripción con su historial de precios. Lo que pagas y cuándo.">This month’s total, a breakdown by category and a page for every subscription with its price history. See what you pay and when.</p>
+          <div class="tags"><span data-en="Recurring payments" data-es="Pagos recurrentes">Recurring payments</span><span data-en="Renewal dates" data-es="Fechas de renovación">Renewal dates</span></div>
+        </div>
+        <div class="feature-media reveal-scale" style="--surface:#eef3f1" data-parallax>
+          <img class="phone" src="../assets/media/trackle/iphone-en-subs.webp" data-src-en="../assets/media/trackle/iphone-en-subs.webp" data-src-es="../assets/media/trackle/iphone-es-subs.webp" width="720" height="1466" alt="Trackle’s subscriptions on iPhone" data-alt-en="Trackle’s subscriptions on iPhone" data-alt-es="Las suscripciones de Trackle en iPhone" loading="lazy">
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="05 · Everywhere" data-es="05 · En todas partes">05 · Everywhere</p>
+          <h3 class="title-s" data-en="Room for more on bigger screens." data-es="Más detalle en pantallas grandes.">Room for more on bigger screens.</h3>
+          <p class="text" data-en="Layouts made for iPhone, iPhone Duo, iPad and Mac, with your data kept in sync through iCloud." data-es="Diseños pensados para iPhone, iPhone Duo, iPad y Mac, con tus datos sincronizados a través de iCloud.">Layouts made for iPhone, iPhone Duo, iPad and Mac, with your data kept in sync through iCloud.</p>
+          <div class="tags"><span>iPad</span><span>Mac</span><span>iPhone Duo</span></div>
+        </div>
+        <div class="feature-media reveal-scale" style="--surface:#eef3f1">
+          <img class="phone" style="width:min(76%,520px);--lift:12%" src="../assets/media/trackle/ipad-en-home.webp" data-src-en="../assets/media/trackle/ipad-en-home.webp" data-src-es="../assets/media/trackle/ipad-es-home.webp" width="1080" height="1404" alt="Trackle on iPad" data-alt-en="Trackle on iPad" data-alt-es="Trackle en iPad" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="wrap">
+      <div class="privacy-card reveal">
+        <div>
+          <p class="eyebrow" data-en="Private by design" data-es="Privacidad, desde el diseño">Private by design</p>
+          <h2 class="title" data-en="Your payments are yours." data-es="Tus pagos son tuyos.">Your payments are yours.</h2>
+        </div>
+        <div>
+          <p class="lead" data-en="Trackle never asks for your bank logins. You decide what to add, edit or delete. Your information stays in Apple’s ecosystem, and iCloud can keep it available on your devices." data-es="Trackle nunca te pide las claves del banco. Tú decides qué añadir, editar o eliminar. Tu información permanece en el ecosistema de Apple e iCloud puede mantenerla disponible en tus dispositivos.">Trackle never asks for your bank logins. You decide what to add, edit or delete. Your information stays in Apple’s ecosystem, and iCloud can keep it available on your devices.</p>
+          <a class="link-arrow" href="./privacy/"><span data-en="Read the privacy policy" data-es="Leer la política de privacidad">Read the privacy policy</span><span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap wrap-narrow">
+      <h2 class="title-s reveal" id="faq-title" style="margin-bottom:28px" data-en="Good to know" data-es="Conviene saber">Good to know</h2>
+      <div class="faq reveal">
+        <details><summary data-en="Does Trackle connect to my bank?" data-es="¿Trackle se conecta a mi banco?">Does Trackle connect to my bank?</summary><p data-en="No. You add the subscriptions and recurring expenses you want to track, so Trackle never needs your bank credentials." data-es="No. Tú añades las suscripciones y gastos recurrentes que quieres controlar, así que Trackle no necesita tus claves bancarias.">No. You add the subscriptions and recurring expenses you want to track, so Trackle never needs your bank credentials.</p></details>
+        <details><summary data-en="Can I use it on iPhone, iPhone Duo, iPad and Mac?" data-es="¿Puedo usarla en iPhone, iPhone Duo, iPad y Mac?">Can I use it on iPhone, iPhone Duo, iPad and Mac?</summary><p data-en="Yes. Trackle includes layouts for iPhone, iPhone Duo, iPad and Mac, with room for more detail on larger screens." data-es="Sí. Trackle incluye diseños para iPhone, iPhone Duo, iPad y Mac, con espacio para más detalle en las pantallas grandes.">Yes. Trackle includes layouts for iPhone, iPhone Duo, iPad and Mac, with room for more detail on larger screens.</p></details>
+        <details><summary data-en="Is it only for digital subscriptions?" data-es="¿Sirve solo para suscripciones digitales?">Is it only for digital subscriptions?</summary><p data-en="No. You can also organize recurring personal expenses such as rent, insurance, utilities or memberships." data-es="No. También puedes organizar gastos personales recurrentes como alquiler, seguros, suministros o cuotas.">No. You can also organize recurring personal expenses such as rent, insurance, utilities or memberships.</p></details>
+        <details><summary data-en="Does Trackle cancel subscriptions for me?" data-es="¿Trackle cancela las suscripciones por mí?">Does Trackle cancel subscriptions for me?</summary><p data-en="No. Trackle helps you see what renews and when. A cancellation is still completed directly with the service provider." data-es="No. Trackle te ayuda a ver qué renueva y cuándo. La cancelación se completa directamente con el proveedor del servicio.">No. Trackle helps you see what renews and when. A cancellation is still completed directly with the service provider.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta" style="padding-top:0">
+    <div class="wrap reveal">
+      <h2 class="title"><span data-en="A clearer view starts here" data-es="Todo empieza por verlo claro">A clearer view starts here</span><span class="dot" style="color:#1fb58f">.</span></h2>
+      <div class="actions"><a class="btn btn-dark" href="https://apps.apple.com/app/id6745257638" data-en="Download on the App Store" data-es="Descargar en App Store">Download on the App Store</a></div>
+    </div>
+  </section>
+
+  <section class="section-tight" style="padding-top:0">
+    <div class="wrap">
+      <a class="next-app reveal" href="../bezly/">
+        <div><p class="small" data-en="Next app" data-es="Siguiente app">Next app</p><strong>Bezly →</strong></div>
+        <img src="../assets/media/icons/bezly.png" alt="" width="72" height="72" loading="lazy">
+      </a>
+    </div>
+  </section>
 </main>
-<a class="next-project" href="../bezly/">
-<span data-en="Discover the next app" data-es="Descubre la siguiente app" >Discover the next app</span>
-<strong>Bezly ↗</strong>
-</a>
-<footer class="site-footer">
-<span>© 2026 clr91dev · <span data-en="Made with care in Madrid" data-es="Hecho con cuidado en Madrid" >Made with care in Madrid</span>
-</span>
-<div class="footer-legal">
-<a href="./privacy/">
-<span data-en="Privacy" data-es="Privacidad" >Privacy</span>
-</a>
-<a href="../terms/">
-<span data-en="Terms" data-es="Términos" >Terms</span>
-</a>
-<a href="../">
-<span data-en="Back to home ↑" data-es="Volver al inicio ↑" >Back to home ↑</span>
-</a>
-</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 clr91dev · Trackle</span>
+    <nav aria-label="Legal">
+      <a href="./privacy/" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="../terms/" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="mailto:clr91dev@gmail.com" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="../" data-en="Home" data-es="Inicio">Home</a>
+    </nav>
+  </div>
 </footer>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Trackle", "applicationCategory": "FinanceApplication", "operatingSystem": "iOS, iPadOS, macOS", "url": "https://samuelclr91-del.github.io/clr91dev/trackle/", "downloadUrl": "https://apps.apple.com/app/id6745257638", "description": "Expenses, income, budgets and subscriptions. A clearer picture of your everyday finances.", "image": "https://samuelclr91-del.github.io/clr91dev/assets/bezly-exports/trackle-home-bezly.webp"}</script>
 </body>
 </html>

@@ -2,146 +2,172 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title data-en="Zuvly — A clearer view of your apps." data-es="Zuvly — Una visión clara de tus apps." >Zuvly — A clearer view of your apps.</title>
-<meta name="description" content="Zuvly is an app in development for exploring App Store Connect reports, reviews and subscription events." data-en="Zuvly is an app in development for exploring App Store Connect reports, reviews and subscription events." data-es="Zuvly es una app en desarrollo para consultar informes de App Store Connect, reseñas y eventos de suscripción.">
-<meta name="theme-color" content="#f5f4f0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zuvly — Your apps, by the numbers.</title>
+<meta name="description" content="Zuvly brings downloads, revenue, subscriptions and reviews from App Store Connect into one place. In development, private beta." data-en="Zuvly brings downloads, revenue, subscriptions and reviews from App Store Connect into one place. In development, private beta." data-es="Zuvly reúne descargas, ingresos, suscripciones y reseñas de App Store Connect en un solo lugar. En desarrollo, beta privada.">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://samuelclr91-del.github.io/clr91dev/zuvly/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://samuelclr91-del.github.io/clr91dev/zuvly/">
-<meta property="og:title" content="Zuvly — A clearer view of your apps.">
-<meta property="og:description" content="A project by clr91dev. In development.">
-<meta property="og:image" content="https://samuelclr91-del.github.io/clr91dev/assets/bezly-exports/zuvly-dashboard-bezly.webp">
-<link rel="icon" href="../assets/zuvly-app-icon.png">
-<link rel="stylesheet" href="../assets/studio.css">
-<script src="../assets/studio.js" defer>
-</script>
+<meta property="og:title" content="Zuvly — Your apps, by the numbers.">
+<meta property="og:description" content="Downloads, revenue, subscriptions and reviews from App Store Connect, in one place.">
+<meta property="og:image" content="https://samuelclr91-del.github.io/clr91dev/assets/media/icons/zuvly.png">
+<link rel="icon" href="../assets/media/icons/zuvly.png">
+<link rel="apple-touch-icon" href="../assets/media/icons/zuvly.png">
+<link rel="stylesheet" href="../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../assets/site.js" defer></script>
 </head>
-<body class="product-page product-zuvly">
-<a class="skip-link" data-en="Skip to content" data-es="Saltar al contenido" href="#main">Skip to content</a>
-<header class="site-header">
-<a class="wordmark" href="../" aria-label="clr91dev — home"><img class="brand-icon" src="../assets/brand/clr91dev-icon-192.png" alt="" width="36" height="36"><span class="brand-name">clr91<span>dev</span></span>
-</a>
-<div class="header-links">
-<a class="desktop-only" href="../#apps">
-<span data-en="Apps" data-es="Apps" >Apps</span>
-</a>
-<a class="desktop-only" href="../#about">
-<span data-en="About" data-es="Sobre mí" >About</span>
-</a>
-<div class="language" aria-label="Language / Idioma">
-<button type="button" data-lang="en" aria-pressed="true">EN</button>
-<button type="button" data-lang="es" aria-pressed="false">ES</button>
-</div>
-<button class="menu-toggle" aria-controls="site-menu" aria-expanded="false" type="button">
-<span data-en="Menu" data-es="Menú" >Menu</span>
-<i aria-hidden="true">
-</i>
-</button>
-</div>
+<body>
+<a class="skip-link" href="#main" data-en="Skip to content" data-es="Saltar al contenido">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="wordmark" href="../" aria-label="clr91dev, home" data-label-en="clr91dev, home" data-label-es="clr91dev, inicio">clr91dev</a>
+    <nav class="nav-links" aria-label="Apps">
+      <a href="../omnly/">Omnly</a>
+      <a href="../trackle/">Trackle</a>
+      <a href="../bezly/">Bezly</a>
+      <a href="../zuvly/" aria-current="page">Zuvly</a>
+    </nav>
+    <div class="nav-end">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-dark btn-sm nav-cta" href="mailto:clr91dev@gmail.com?subject=Zuvly" data-en="Ask for access" data-es="Pide acceso">Ask for access</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" data-en="Menu" data-es="Menú">Menu</button>
+    </div>
+  </div>
+  <div class="nav-menu" id="nav-menu" hidden>
+    <nav class="wrap" aria-label="Menu" data-label-en="Menu" data-label-es="Menú">
+      <a href="../" data-en="Home" data-es="Inicio">Home</a>
+      <a href="../omnly/">Omnly</a>
+      <a href="../trackle/">Trackle</a>
+      <a href="../bezly/">Bezly</a>
+      <a href="../zuvly/" aria-current="page">Zuvly</a>
+      <a href="mailto:clr91dev@gmail.com?subject=Zuvly" data-en="Ask for access" data-es="Pide acceso">Ask for access</a>
+    </nav>
+  </div>
 </header>
-<div class="menu-panel" id="site-menu" hidden>
-<nav aria-label="Menu">
-<a href="../trackle/">Trackle ↗</a>
-<a href="../bezly/">Bezly ↗</a>
-<a href="../zuvly/">Zuvly ↗</a>
-<a href="../omnly/">Omnly ↗</a>
-<a href="../#about">
-<span data-en="A little about me" data-es="Un poco sobre mí" >A little about me</span>
-</a>
-<a href="../#contact">
-<span data-en="Let’s talk" data-es="Hablemos" >Let’s talk</span>
-</a>
-</nav>
-<div class="menu-bottom">
-<a href="mailto:clr91dev@gmail.com">clr91dev@gmail.com ↗</a>
-<span data-en="Independent apps. Made in Madrid." data-es="Apps independientes. Hechas en Madrid." >Independent apps. Made in Madrid.</span>
-</div>
-</div>
+
 <main id="main">
-<section class="product-intro">
-<div>
-<div class="product-name">
-<img src="../assets/zuvly-app-icon.png" alt="" width="1024" height="1024">
-<span>Zuvly</span>
-</div>
-<h1 data-en="Your apps. A clearer picture." data-es="Tus apps. Una visión más clara." >Your apps. A clearer picture.</h1>
-</div>
-<div class="intro-right">
-<p data-en="A focused space to explore your App Store Connect reports, customer reviews and subscription events." data-es="Un espacio para consultar tus informes de App Store Connect, las reseñas y los eventos de suscripción." >A focused space to explore your App Store Connect reports, customer reviews and subscription events.</p>
-<div class="product-actions">
-<a class="store-link" href="mailto:clr91dev@gmail.com?subject=Zuvly">
-<span data-en="Ask about Zuvly ↗" data-es="Preguntar por Zuvly ↗" >Ask about Zuvly ↗</span>
-</a>
-</div>
-<p class="product-platform" data-en="In development · Not yet available to download" data-es="En desarrollo · Todavía no disponible para descargar" >In development · Not yet available to download</p>
-</div>
-</section>
-<div class="product-cover" data-preview data-preview-name="Zuvly">
-<div class="device-switch" role="group" aria-label="Device preview" data-label-en="Device preview" data-label-es="Vista de dispositivo">
-<span data-en="Preview" data-es="Vista">Preview</span>
-<div>
-<button type="button" data-preview-device="phone" aria-pressed="true">iPhone</button>
-<button type="button" data-preview-device="duo" aria-pressed="false">iPhone Duo</button>
-</div>
-</div>
-<div class="project-art zuvly-scene native-scene" >
-<img class="scene-render" src="../assets/bezly-exports/zuvly-dashboard-bezly.webp" alt="Zuvly — device mockup created with Bezly" data-alt-en="Zuvly — device mockup created with Bezly" data-alt-es="Zuvly — mockup creado con Bezly" width="2400" height="1350" loading="lazy" decoding="async" data-src-phone="../assets/bezly-exports/zuvly-dashboard-bezly.webp" data-src-duo="../assets/bezly-exports/zuvly-duo-bezly.webp">
-<span class="project-backword">Zuvly</span>
-<span class="scene-note" data-en="See the bigger picture." data-es="Mira el conjunto." >See the bigger picture.</span>
-<span class="scene-tag" data-en="In development · Demo data" data-es="En desarrollo · Datos de demostración" >In development · Demo data</span>
-</div>
-<div class="product-cover-caption">
-<span>Zuvly / clr91dev</span>
-<span data-en="Demo workspace. Image created with Bezly." data-es="Espacio de demostración. Imagen creada con Bezly." >Demo workspace. Image created with Bezly.</span>
-</div>
-</div>
-<section class="product-story">
-<p class="eyebrow" data-en="The project" data-es="El proyecto" >The project</p>
-<div class="story-copy">
-<h2 data-en="Less switching. More perspective." data-es="Menos saltos. Más perspectiva." >Less switching. More perspective.</h2>
-<p data-en="Zuvly brings app reports, reviews and subscription events into a focused interface for iPhone, iPhone Duo and iPad. The project is still in development; the screen shown here uses sample data." data-es="Zuvly reúne informes, reseñas y eventos de suscripción en una interfaz para iPhone, iPhone Duo y iPad. El proyecto sigue en desarrollo; la pantalla que ves utiliza datos de demostración." >Zuvly brings app reports, reviews and subscription events into a focused interface for iPhone, iPhone Duo and iPad. The project is still in development; the screen shown here uses sample data.</p>
-</div>
-</section>
-<section class="zuvly-overview">
-<article>
-<span class="eyebrow">01</span>
-<h2 data-en="See the wider picture" data-es="Mira el conjunto" >See the wider picture</h2>
-<p data-en="Explore downloads and revenue reports by period, with a visual overview of your apps." data-es="Consulta informes de descargas e ingresos por periodo, con una panorámica de tus apps." >Explore downloads and revenue reports by period, with a visual overview of your apps.</p>
-</article>
-<article>
-<span class="eyebrow">02</span>
-<h2 data-en="Listen to your customers" data-es="Escucha a tus usuarios" >Listen to your customers</h2>
-<p data-en="Read imported customer reviews and explore the feedback behind the numbers." data-es="Consulta las reseñas importadas y explora los comentarios que hay detrás de los números." >Read imported customer reviews and explore the feedback behind the numbers.</p>
-</article>
-<article>
-<span class="eyebrow">03</span>
-<h2 data-en="Follow subscription events" data-es="Sigue los eventos de suscripción" >Follow subscription events</h2>
-<p data-en="Explore the subscription events received by a configured workspace, alongside the rest of your app activity." data-es="Explora los eventos de suscripción recibidos por un espacio configurado junto al resto de la actividad de tus apps." >Explore the subscription events received by a configured workspace, alongside the rest of your app activity.</p>
-</article>
-</section>
-<section class="product-cta">
-<h2 data-en="An idea taking shape." data-es="Una idea que toma forma." >An idea taking shape.</h2>
-<a class="store-link" href="mailto:clr91dev@gmail.com?subject=Zuvly">
-<span data-en="Get in touch ↗" data-es="Ponte en contacto ↗" >Get in touch ↗</span>
-</a>
-</section>
+  <section class="p-hero">
+    <div class="wrap">
+      <img class="p-icon reveal-scale" src="../assets/media/icons/zuvly.png" alt="" width="120" height="120">
+      <p class="reveal" style="margin-bottom:22px"><span class="badge" style="background:var(--surface);color:var(--ink-2)"><i aria-hidden="true"></i><span data-en="In development · Private beta" data-es="En desarrollo · Beta privada">In development · Private beta</span></span></p>
+      <h1 class="display reveal" style="--d:.06s"><span data-en="Your apps, by the numbers" data-es="Tus apps, en cifras">Your apps, by the numbers</span><span class="dot" style="color:#5b8cff">.</span></h1>
+      <p class="lead reveal" style="--d:.14s" data-en="Downloads, revenue, subscriptions and reviews from App Store Connect, in one place." data-es="Descargas, ingresos, suscripciones y reseñas de App Store Connect, en un solo lugar.">Downloads, revenue, subscriptions and reviews from App Store Connect, in one place.</p>
+      <div class="actions reveal" style="--d:.22s">
+        <a class="btn btn-dark" href="mailto:clr91dev@gmail.com?subject=Zuvly" data-en="Ask about the beta" data-es="Pregunta por la beta">Ask about the beta</a>
+        <a class="link-arrow" href="#features"><span data-en="Take a look" data-es="Echa un vistazo">Take a look</span><span aria-hidden="true">↓</span></a>
+      </div>
+      <p class="small reveal" style="--d:.28s" data-en="For iPhone, iPad and iPhone Duo · Not yet available to download · Images use demo data" data-es="Para iPhone, iPad e iPhone Duo · Todavía no disponible para descargar · Imágenes con datos de demostración">For iPhone, iPad and iPhone Duo · Not yet available to download · Images use demo data</p>
+    </div>
+  </section>
+
+  <section class="p-film">
+    <div class="wrap">
+      <div class="film-frame dark reveal-scale" style="--panel-bg:#232227">
+        <div class="trio" data-parallax>
+          <img src="../assets/media/zuvly/iphone-en-map.webp" data-src-en="../assets/media/zuvly/iphone-en-map.webp" data-src-es="../assets/media/zuvly/iphone-es-map.webp" width="720" height="1168" alt="" loading="lazy">
+          <img src="../assets/media/zuvly/iphone-en-overview.webp" data-src-en="../assets/media/zuvly/iphone-en-overview.webp" data-src-es="../assets/media/zuvly/iphone-es-overview.webp" width="720" height="1168" alt="Zuvly on iPhone with demo data: downloads, revenue and new subscribers" data-alt-en="Zuvly on iPhone with demo data: downloads, revenue and new subscribers" data-alt-es="Zuvly en iPhone con datos de demostración: descargas, ingresos y altas">
+          <img src="../assets/media/zuvly/iphone-en-subscriptions.webp" data-src-en="../assets/media/zuvly/iphone-en-subscriptions.webp" data-src-es="../assets/media/zuvly/iphone-es-subscriptions.webp" width="720" height="1168" alt="" loading="lazy">
+        </div>
+      </div>
+      <p class="small film-caption" data-en="Zuvly 1.1 with the demo workspace." data-es="Zuvly 1.1 con el espacio de demostración.">Zuvly 1.1 with the demo workspace.</p>
+    </div>
+  </section>
+
+  <section class="section-tight statement">
+    <div class="wrap reveal">
+      <p class="eyebrow" data-en="The project" data-es="El proyecto">The project</p>
+      <h2 class="title" data-en="Less jumping around. More perspective." data-es="Menos saltos. Más perspectiva.">Less jumping around. More perspective.</h2>
+      <p class="lead" data-en="Zuvly brings reports, reviews and subscription events together in one interface for iPhone, iPhone Duo and iPad. It’s still in development and runs as a private beta." data-es="Zuvly reúne informes, reseñas y eventos de suscripción en una interfaz para iPhone, iPhone Duo e iPad. Sigue en desarrollo y funciona como beta privada.">Zuvly brings reports, reviews and subscription events together in one interface for iPhone, iPhone Duo and iPad. It’s still in development and runs as a private beta.</p>
+    </div>
+  </section>
+
+  <section class="section" id="features" aria-label="Features" data-label-en="Features" data-label-es="Funciones">
+    <div class="wrap features">
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="01 · Overview" data-es="01 · Resumen">01 · Overview</p>
+          <h3 class="title-s" data-en="Your business at a glance." data-es="Tu negocio, de un vistazo.">Your business at a glance.</h3>
+          <p class="text" data-en="Downloads, revenue and subscribers in one place, with reports by period across all your apps." data-es="Descargas, ingresos y suscriptores en un solo lugar, con informes por periodo de todas tus apps.">Downloads, revenue and subscribers in one place, with reports by period across all your apps.</p>
+        </div>
+        <div class="feature-media dark reveal-scale" style="--panel-bg:#232227" data-parallax>
+          <img class="phone" src="../assets/media/zuvly/iphone-en-overview.webp" data-src-en="../assets/media/zuvly/iphone-en-overview.webp" data-src-es="../assets/media/zuvly/iphone-es-overview.webp" width="720" height="1168" alt="Zuvly’s overview" data-alt-en="Zuvly’s overview" data-alt-es="El resumen de Zuvly" loading="lazy">
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="02 · Users" data-es="02 · Usuarios">02 · Users</p>
+          <h3 class="title-s" data-en="See who uses your apps." data-es="Quién usa tus apps.">See who uses your apps.</h3>
+          <p class="text" data-en="Active users, countries and the latest reviews, so you can read the comments behind the numbers." data-es="Usuarios activos, países y las últimas reseñas, para leer los comentarios que hay detrás de los números.">Active users, countries and the latest reviews, so you can read the comments behind the numbers.</p>
+        </div>
+        <div class="feature-media dark reveal-scale" style="--panel-bg:#232227" data-parallax>
+          <img class="phone hang" src="../assets/media/zuvly/iphone-en-users.webp" data-src-en="../assets/media/zuvly/iphone-en-users.webp" data-src-es="../assets/media/zuvly/iphone-es-users.webp" width="720" height="1168" alt="Users in Zuvly" data-alt-en="Users in Zuvly" data-alt-es="Usuarios en Zuvly" loading="lazy">
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="03 · Subscriptions" data-es="03 · Suscripciones">03 · Subscriptions</p>
+          <h3 class="title-s" data-en="Subscriptions under control." data-es="Tus suscripciones, bajo control.">Subscriptions under control.</h3>
+          <p class="text" data-en="MRR, new and lost subscribers by app and by type, plus verified subscription events from StoreKit." data-es="MRR, altas y bajas por app y por tipo, además de los eventos de suscripción verificados de StoreKit.">MRR, new and lost subscribers by app and by type, plus verified subscription events from StoreKit.</p>
+        </div>
+        <div class="feature-media dark reveal-scale" style="--panel-bg:#232227" data-parallax>
+          <img class="phone" src="../assets/media/zuvly/iphone-en-subscriptions.webp" data-src-en="../assets/media/zuvly/iphone-en-subscriptions.webp" data-src-es="../assets/media/zuvly/iphone-es-subscriptions.webp" width="720" height="1168" alt="Subscriptions in Zuvly" data-alt-en="Subscriptions in Zuvly" data-alt-es="Suscripciones en Zuvly" loading="lazy">
+        </div>
+      </article>
+      <article class="feature flip">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="04 · Payouts" data-es="04 · Pagos">04 · Payouts</p>
+          <h3 class="title-s" data-en="Know when you get paid." data-es="Sabe cuándo cobras.">Know when you get paid.</h3>
+          <p class="text" data-en="Apple’s next payout and what you keep, alongside the payments already received." data-es="El próximo pago de Apple y lo que te queda, junto a los pagos ya recibidos.">Apple’s next payout and what you keep, alongside the payments already received.</p>
+        </div>
+        <div class="feature-media dark reveal-scale" style="--panel-bg:#232227" data-parallax>
+          <img class="phone hang" src="../assets/media/zuvly/iphone-en-payments.webp" data-src-en="../assets/media/zuvly/iphone-en-payments.webp" data-src-es="../assets/media/zuvly/iphone-es-payments.webp" width="720" height="1168" alt="Payouts in Zuvly" data-alt-en="Payouts in Zuvly" data-alt-es="Pagos en Zuvly" loading="lazy">
+        </div>
+      </article>
+      <article class="feature">
+        <div class="feature-copy reveal">
+          <p class="eyebrow" data-en="05 · Map" data-es="05 · Mapa">05 · Map</p>
+          <h3 class="title-s" data-en="Your users on the map." data-es="Tus usuarios, en el mapa.">Your users on the map.</h3>
+          <p class="text" data-en="See which App Store territories your downloads come from. In light mode too, or matching the system." data-es="Descubre de qué territorios del App Store llegan tus descargas. También en modo claro, o como el sistema.">See which App Store territories your downloads come from. In light mode too, or matching the system.</p>
+        </div>
+        <div class="feature-media dark reveal-scale" style="--panel-bg:#232227" data-parallax>
+          <img class="phone" src="../assets/media/zuvly/iphone-en-map.webp" data-src-en="../assets/media/zuvly/iphone-en-map.webp" data-src-es="../assets/media/zuvly/iphone-es-map.webp" width="720" height="1168" alt="The downloads map in Zuvly" data-alt-en="The downloads map in Zuvly" data-alt-es="El mapa de descargas de Zuvly" loading="lazy">
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap reveal">
+      <h2 class="title"><span data-en="An idea taking shape" data-es="Una idea que toma forma">An idea taking shape</span><span class="dot" style="color:#5b8cff">.</span></h2>
+      <div class="actions"><a class="btn btn-dark" href="mailto:clr91dev@gmail.com?subject=Zuvly" data-en="Get in touch" data-es="Ponte en contacto">Get in touch</a></div>
+    </div>
+  </section>
+
+  <section class="section-tight" style="padding-top:0">
+    <div class="wrap">
+      <a class="next-app reveal" href="../omnly/">
+        <div><p class="small" data-en="Next app" data-es="Siguiente app">Next app</p><strong>Omnly →</strong></div>
+        <img class="mac-icon" src="../assets/media/icons/omnly.png" alt="" width="72" height="72" loading="lazy">
+      </a>
+    </div>
+  </section>
 </main>
-<a class="next-project" href="../trackle/">
-<span data-en="Discover the next app" data-es="Descubre la siguiente app" >Discover the next app</span>
-<strong>Trackle ↗</strong>
-</a>
-<footer class="site-footer">
-<span>© 2026 clr91dev · Zuvly</span>
-<div class="footer-legal">
-<a href="./privacy/"><span data-en="Privacy" data-es="Privacidad">Privacy</span></a>
-<a href="mailto:clr91dev@gmail.com">
-<span data-en="Contact" data-es="Contacto" >Contact</span>
-</a>
-<a href="../">
-<span data-en="Back to home ↑" data-es="Volver al inicio ↑" >Back to home ↑</span>
-</a>
-</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <span>© 2026 clr91dev · Zuvly</span>
+    <nav aria-label="Legal">
+      <a href="./privacy/" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="mailto:clr91dev@gmail.com" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="../" data-en="Home" data-es="Inicio">Home</a>
+    </nav>
+  </div>
 </footer>
 </body>
 </html>

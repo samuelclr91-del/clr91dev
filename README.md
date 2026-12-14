@@ -1,6 +1,6 @@
 # clr91dev
 
-Portfolio de Samuel y páginas de Trackle, Bezly y Zuvly. Sitio estático publicado con GitHub Pages desde la rama `main`, sin dependencias ni proceso de compilación.
+Portfolio de Samuel y páginas de Omnly, Trackle, Bezly y Zuvly. Sitio estático publicado con GitHub Pages desde la rama `main`, sin dependencias ni proceso de compilación.
 
 ## Vista previa
 
@@ -12,19 +12,17 @@ Abre `http://127.0.0.1:4173` en tu navegador.
 
 ## Contenido
 
-- `index.html`: portada, galería de apps, presentación y contacto.
-- `trackle/index.html` y `bezly/index.html`: páginas de producto.
-- `assets/studio.css`: diseño compartido y adaptaciones para móvil.
-- `assets/studio.js`: idioma, menú y galería.
-- `assets/studio/`: versiones WebP optimizadas de los mockups actuales del repositorio; los archivos originales se conservan en sus carpetas.
-- `assets/bezly-exports/`: nuevas composiciones exportadas desde Bezly para Mac, a partir de las capturas actuales de las apps.
-- `zuvly/index.html`: proyecto Zuvly, con estado de desarrollo y datos de demostración.
-- `artwork/README.md`: procedencia de las imágenes y ubicación de los originales locales.
-- `assets/studio-legal.css`: apariencia de las páginas legales y de soporte, con su contenido original.
+- `index.html`: portada, las cuatro apps, presentación y contacto.
+- `omnly/`, `trackle/`, `bezly/` y `zuvly/`: páginas de producto, cada una con sus páginas legales.
+- `privacy/`: índice con la política de privacidad de cada app. `terms/`: términos de uso de Trackle. `privacy.html` y `terms.html` redirigen a ellas.
+- `assets/site.css`: diseño compartido, adaptaciones para móvil y movimiento reducido.
+- `assets/site.js`: idioma, menú, apariciones al hacer scroll, vídeos, la demo de Omnly y el parallax.
+- `assets/media/`: retrato, iconos, capturas y vídeos de cada app, en WebP y MP4.
+- `assets/studio-legal.css`, `bezly/legal.css` y `bezly/legal.js`: apariencia de las páginas legales y de soporte de Bezly.
 
-Los textos en inglés y español se editan en los atributos `data-en` y `data-es`. Las descripciones de imágenes usan `data-alt-en` y `data-alt-es`. El sitio usa el idioma del navegador y recuerda la selección del visitante. Las capturas muestran los idiomas de los mockups originales.
+Los textos en inglés y español se editan en los atributos `data-en` y `data-es`. Las descripciones de imágenes usan `data-alt-en` y `data-alt-es`, y las imágenes o vídeos que cambian con el idioma, `data-src-en` y `data-src-es` (y `data-poster-en` y `data-poster-es`). El sitio usa el idioma del navegador y recuerda la selección del visitante.
 
-El diseño utiliza DM Sans y Caveat de Google Fonts, con fuentes locales de respaldo. El menú se cierra con Escape; la galería admite flechas, teclado y desplazamiento táctil. Se respeta la preferencia de movimiento reducido.
+El diseño usa la fuente del sistema, sin fuentes externas. Los vídeos solo se cargan y reproducen cuando están en pantalla. Con movimiento reducido, todo se muestra sin animación y nada se reproduce solo.
 
 ## Dirección pública
 
